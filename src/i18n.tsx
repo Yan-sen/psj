@@ -32,6 +32,13 @@ const dict = {
   "nav.quote": ["Request Quote", "获取报价"],
   // home
   "home.kicker": ["Licensed CITES Exporter · China", "持有 CITES 出口资质 · 中国"],
+  // export map
+  "map.kicker": ["Global Reach", "全球出口网络"],
+  "map.title": ["Exported to 13 Countries & Regions", "已出口 13 个国家与地区"],
+  "map.sub": [
+    "Every shipment documented with CITES permits, health certificates and air waybills. Ask us for the paperwork of any route before you order.",
+    "每票货物均附 CITES 许可证、健康证明与空运单。下单前可要求查验任一路线的历史凭证。",
+  ],
   // Hamm show pre-order banner
   "hamm.badge": ["Terraristika Hamm · December 2026", "德国 Hamm 爬宠展 · 2026年12月"],
   "hamm.title": ["Retail Pre-orders Now Open — Show Pickup Available", "零售预定通道开启 · 展会现场交付"],
