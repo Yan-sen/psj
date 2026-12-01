@@ -2,7 +2,6 @@ import { Link } from "react-router";
 import { trpc } from "@/providers/trpc";
 import { BRAND } from "@/config";
 import SpeciesTable from "@/components/SpeciesTable";
-import ExportMap from "@/components/ExportMap";
 import { useLang, useT } from "@/i18n";
 
 export default function Home() {
@@ -65,18 +64,6 @@ export default function Home() {
               <div className="mt-1 text-xs text-neutral-500">{t(b)}</div>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* Export markets map */}
-      <section className="border-b border-neutral-200 bg-[#06162d] text-white">
-        <div className="mx-auto max-w-6xl px-4 py-14">
-          <div className="text-xs uppercase tracking-[0.3em] text-[#c9a227]">{t("map.kicker")}</div>
-          <h2 className="mt-2 font-serif-display text-2xl font-bold md:text-3xl">{t("map.title")}</h2>
-          <p className="mt-3 max-w-2xl text-sm leading-6 text-neutral-300">{t("map.sub")}</p>
-          <div className="mt-8">
-            <ExportMap />
-          </div>
         </div>
       </section>
 
