@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { trpc } from "@/providers/trpc";
 import { BRAND } from "@/config";
 import SpeciesTable from "@/components/SpeciesTable";
+import ExportAtlas from "@/components/ExportAtlas";
 import { useLang, useT } from "@/i18n";
 
 export default function Home() {
@@ -64,6 +65,13 @@ export default function Home() {
               <div className="mt-1 text-xs text-neutral-500">{t(b)}</div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Export destinations */}
+      <section className="border-b border-[#294058] bg-[#06162d] px-4 py-16">
+        <div className="mx-auto max-w-7xl">
+          <ExportAtlas />
         </div>
       </section>
 
